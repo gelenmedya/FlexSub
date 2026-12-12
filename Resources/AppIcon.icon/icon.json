@@ -1,0 +1,20 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.97000,0.95000,0.92000,1.00000"
+  },
+  "groups" : [
+    {
+      "name" : "Woofer",
+      "layers" : [
+        { "name" : "cap", "image-name" : "cap.svg", "glass" : true },
+        { "name" : "ring", "image-name" : "ring.svg", "glass" : true }
+      ],
+      "shadow" : { "kind" : "layer-color", "opacity" : 0.5 },
+      "translucency" : { "enabled" : true, "value" : 0.4 },
+      "specular" : true
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [ "macOS" ]
+  }
+}
